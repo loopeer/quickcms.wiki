@@ -73,6 +73,22 @@
     array('column' => 8, 'type' => 'date', 'format' => 'Y-m-d H:i')
 ),
 ```
+###### 列表排序
+```
+'sort' => ['created_at', 'desc'],
+```
+###### 列表条件
+```
+'index_where' => array(
+   array('column' => 'news_type', 'operator' => '=', 'value' => 2),
+   array('column' => 'news_type', 'operator' => 'whereIn', 'value' => [1,2]),
+   array('column' => 'news_type', 'operator' => 'whereNotIn', 'value' => [1,2]),
+   array('column' => 'news_type', 'operator' => 'whereBetween', 'value' => [1,2]),
+   array('column' => 'news_type', 'operator' => 'whereNotBetween', 'value' => [1,2]),
+   array('column' => 'news_type', 'operator' => 'whereNull'),
+   array('column' => 'news_type', 'operator' => 'whereNotNull'),
+),
+```
 #### 编辑页面
 ###### 显示字段
 ```
@@ -122,6 +138,12 @@
       'max_error_msg' => '最多只允许上传%s张图片',
       'editable' => true
    ),
+),
+```
+###### 隐藏元素
+```
+'edit_hidden' => array(
+   array('name' => 'news_type', 'value' => 2),
 ),
 ```
 ### 详情页面
