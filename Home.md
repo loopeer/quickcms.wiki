@@ -172,3 +172,50 @@
    ]
 ),
 ```
+### 操作按钮
+###### 增删改查(不配置时，系统默认为true)
+```
+'curd_action' => array(
+   'create' => false,
+   'edit' => false,
+   'detail' => false,
+   'delete' => false,
+),
+```
+###### 操作功能
+```
+'table_action' => array(
+   // 状态变更    
+   array(
+     'type' => 'confirm',
+     'name' => 'enabled_btn',
+     'display_name' => '启用',
+     'url' => '/admin/test/changeStatus',
+     'data' => array('status' => 1, 'publish_time' => 'now'),
+     'where' => array('status' => [0, 1]),
+   ),
+   // 操作自定义
+   array(
+        'type' => 'redirect_with_id',
+        'name' => 'add_topic',
+        'display_name' => '添加话题',
+        'method' => 'get',
+        'url' => '/admin/account/addTopic'
+   ),
+   // 模态框
+   array(
+     'type' => 'dialog',
+     'name' => 'edit_permission',
+     'target' => 'edit_permission',
+     'dialog_title' => '分配权限',
+     'display_name' => '分配权限',
+     'url' => '/admin/roles/permissions/',
+     'form' => array(
+        'form_id' => 'smart-form-permissions',
+        'submit_id' => 'confirmPermission',
+        'success_msg' => '分配权限成功，重新登陆后即可更新左侧菜单栏',
+        'failure_msg' => '分配失败'
+     ),
+   ),
+),
+```
