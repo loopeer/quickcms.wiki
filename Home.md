@@ -66,3 +66,10 @@
     ),
 ),
 ```
+###### 显示字段格式化
+```
+'index_column_format' => array(
+    array('column' => 3, 'type' => 'amount'),
+    array('column' => 8, 'type' => 'date', 'format' => 'Y-m-d H:i')
+),
+```
