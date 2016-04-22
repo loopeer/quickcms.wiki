@@ -73,3 +73,54 @@
     array('column' => 8, 'type' => 'date', 'format' => 'Y-m-d H:i')
 ),
 ```
+#### 编辑页面
+###### 显示字段
+```
+'edit_column' => array('name', 'title', 'publish_time', 'test_time'),
+```
+###### 显示名称
+```
+'edit_column_name' => array('名称', '标题', '发布日期', '测试日期'),
+```
+###### 控件类型
+```
+'edit_column_detail' => array(
+   // 下拉控件
+   'name' => array(
+      'type' => 'selector',
+      'selector_key' => 'test_selector',
+      'validator' => array('required' => true)
+   ),
+   // 默认input输入框
+   'title' => array('validator' => array('required' => true)),
+   // 日期控件
+   'publish_time' => array(
+      'type' => 'date',
+      'default_value' => 'now',
+      'date_picker' => array(
+         'dateFormat' => 'yy-mm-dd',
+         'yearRange' => '-10:+10',
+         'minDate' => '-2',
+         'maxDate' => '+2',
+       ),
+       'validator' => array('required' => true)
+   ),
+   // 时间控件
+   'test_time' => array(
+      'type' => 'time',
+      'validator' => array('required' => true)),
+    ),
+   // 编辑器控件(编辑器额外需要引入模板，在外层配置：'edit_editor' => true,编辑器控件才生效)
+   'summary' => array('type' => 'editor'),
+   // 图片控件
+   'image' => array(
+      'type' => 'image',
+      'name' => 'image',
+      'min_count' => 1,
+      'max_count' => 1,
+      'min_error_msg' => '至少上传%s张图片',
+      'max_error_msg' => '最多只允许上传%s张图片',
+      'editable' => true
+   ),
+),
+```
