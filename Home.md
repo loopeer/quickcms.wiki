@@ -14,7 +14,7 @@
 ```
 'index_column_name' => array('ID', '名称', '状态', '操作'),
 ```
-###### 多表关联
+###### 多表关联表
 ```
 'index_multi_join' => array(
         ['users', 'tests.user_id', '=', 'users.id'],
@@ -24,4 +24,37 @@
 ###### 多表关联字段
 ```
 'index_multi_column' => array('user_id', 'users.name as user_name', 'tests.name', 'roles.name as role_name'),
+```
+###### 显示字段自定义
+```
+'index_column_rename' => array(
+   // 枚举映射
+   'name' => array(
+   'type' => 'selector',
+      'param' => 'test_selector'
+   ),
+   // 显示样式映射
+   'status' => array(
+      'type' => 'normal',
+      'param' => array(
+         0 => '<span class="label label-default">未启用</span>',
+         1 => '<span class="label label-success">已启用</span>',
+      )
+    ),
+    // 模态框
+    'id' => array(
+       'type' => 'dialog',
+       'param' => array(
+          // a标签name名称
+          'name' => 'test_btn',
+          //模态框名称
+          'target' => 'test_dialog',
+          //模态框标题
+          'dialog_title' => 'Modal',
+          //模态框路由，结尾的'/'不能省略，url后会传递id值，路由需配置
+          'url' => '/admin/test/detail/',
+          'width' => '80%'
+        )
+    )
+),
 ```
