@@ -14,7 +14,7 @@
 ```
 'index_column_name' => array('ID', '名称', '状态', '操作'),
 ```
-###### 多表关联表
+###### 多表关联
 ```
 'index_multi_join' => array(
         ['users', 'tests.user_id', '=', 'users.id'],
@@ -122,5 +122,53 @@
       'max_error_msg' => '最多只允许上传%s张图片',
       'editable' => true
    ),
+),
+```
+### 详情页面
+###### 显示字段
+```
+'detail_column' => ['id', 'name', 'title',  'status', 'created_at'],
+```
+###### 显示名称
+```
+'detail_column_name' => array('ID', '名称', '标题', '状态', '创建时间'),
+```
+###### 多表关联
+```
+'detail_multi_join' => array(
+   ['users', 'users.id', '=', 'feedbacks.account_id'],
+),
+```
+###### 多表关联字段
+```
+'detail_multi_column' => array(
+   'users.email as email', 'feedbacks.*'
+),
+```
+###### 控件类型
+```
+'detail_column_rename' => array(
+   // 金额
+   'amount' => ['type' => 'amount'],
+   // 图片
+   'image' => ['type' => 'image'],
+   // 重命名
+   'status' => [
+      'type' => 'normal',
+      'param' => [
+         '0' => '<span class="label-default status">未上线</span>',
+         '1' => '<span class="label-success status">已上线</span>'
+      ]
+   ],
+   // 下拉枚举
+   'type' => [
+      'type' => 'selector',
+      'param' => 'test_type'
+   ],
+   // 日期
+   'created_at' => [
+      'type' => 'date',
+      'format' => 'Y-m-d H:i'
+   ]
 ),
 ```
