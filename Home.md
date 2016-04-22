@@ -75,7 +75,7 @@
 ```
 ###### 列表排序
 ```
-'sort' => ['created_at', 'desc'],
+'sort' => array(['created_at', 'desc'], ['test_time', 'desc']),
 ```
 ###### 列表条件
 ```
