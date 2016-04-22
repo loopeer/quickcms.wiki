@@ -30,10 +30,10 @@
 'index_column_rename' => array(
    // 枚举映射
    'name' => array(
-   'type' => 'selector',
+      'type' => 'selector',
       'param' => 'test_selector'
    ),
-   // 显示样式映射
+   // 不同值显示不同样式
    'status' => array(
       'type' => 'normal',
       'param' => array(
@@ -55,6 +55,14 @@
           'url' => '/admin/test/detail/',
           'width' => '80%'
         )
-    )
+    ),
+    // html样式替换
+    'avatar' => array(
+       'type' => 'html',
+       // 图片样式
+       'param' => '<a href="%s" target="_blank"><img style="width:50px;height:50px" src="%s" alt=""></a>',
+       // 链接样式
+       //'param' => '<a href="%s" target="_blank" title="%s">点击查看</a>',
+    ),
 ),
 ```
