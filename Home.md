@@ -191,7 +191,11 @@
    'created_at' => [
       'type' => 'date',
       'format' => 'Y-m-d H:i'
-   ]
+   ],
+   // html
+   'title' => [
+      'type' => 'html'
+   ],
 ),
 ```
 ### 操作按钮
