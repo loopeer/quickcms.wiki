@@ -101,10 +101,11 @@
 ###### 控件类型
 ```
 'edit_column_detail' => array(
-   // 下拉控件
+   // 下拉控件[style:select|select2]
    'name' => array(
       'type' => 'selector',
       'selector_key' => 'test_selector',
+      'style' => 'select',
       'validator' => array('required' => true)
    ),
    // 默认input输入框
