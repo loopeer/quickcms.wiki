@@ -10,7 +10,7 @@
 ```
 'index_column' => array('id', 'name', 'status'),
 ```
-###### 显示名称(必填)
+###### 显示名称(默认读取表字段的comment)
 ```
 'index_column_name' => array('ID', '名称', '状态', '操作'),
 ```
@@ -94,7 +94,7 @@
 ```
 'edit_column' => array('name', 'title', 'publish_time', 'test_time'),
 ```
-###### 显示名称
+###### 显示名称(默认读取表字段的comment)
 ```
 'edit_column_name' => array('名称', '标题', '发布日期', '测试日期'),
 ```
@@ -156,7 +156,7 @@
 ```
 'detail_column' => ['id', 'name', 'title',  'status', 'created_at'],
 ```
-###### 显示名称
+###### 显示名称(默认读取表字段的comment)
 ```
 'detail_column_name' => array('ID', '名称', '标题', '状态', '创建时间'),
 ```
