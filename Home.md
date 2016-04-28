@@ -127,7 +127,11 @@
       'validator' => array('required' => true)),
     ),
    // 编辑器控件(编辑器额外需要引入模板，在外层配置：'edit_editor' => true,编辑器控件才生效)
-   'summary' => array('type' => 'editor'),
+   // toolbars自定义工具参考：[http://fex.baidu.com/ueditor/#start-toolbar]
+   'summary' => array(
+      'type' => 'editor'
+      'toolbars' => ['fullscreen', 'source', 'undo', 'redo', 'bold']
+    ),
    // 图片控件
    'image' => array(
       'type' => 'image',
