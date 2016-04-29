@@ -64,6 +64,10 @@
        // 链接样式
        //'param' => '<a href="%s" target="_blank" title="%s">点击查看</a>',
     ),
+    'title' => array(
+       'type' => 'limit',
+       'param' => '50'
+     ),
 ),
 ```
 ###### 显示字段格式化
