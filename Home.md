@@ -225,6 +225,7 @@
      'type' => 'confirm',
      'name' => 'enabled_btn',
      'display_name' => '启用',
+     'permission' => 'admin.test.changeStatus.enabled',
      'url' => '/admin/test/changeStatus',
      'data' => array('status' => 1, 'publish_time' => 'now'),
      'where' => array('status' => [0, 1]),
