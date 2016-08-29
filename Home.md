@@ -209,7 +209,8 @@
    'title' => [
       'type' => 'html'
    ],
-   'title' => [
+   // 多语言
+   'name' => [
       'type' => 'language'
    ],
 ),
