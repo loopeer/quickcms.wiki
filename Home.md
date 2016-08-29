@@ -147,6 +147,10 @@
       'max_error_msg' => '最多只允许上传%s张图片',
       'editable' => true
    ),
+   // 多语言
+   'name' => array(
+      'type' => 'language',
+   ),
 ),
 ```
 ###### 隐藏元素
@@ -204,6 +208,9 @@
    // html
    'title' => [
       'type' => 'html'
+   ],
+   'title' => [
+      'type' => 'language'
    ],
 ),
 ```
