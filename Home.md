@@ -135,6 +135,7 @@
    // toolbars自定义工具参考：[http://fex.baidu.com/ueditor/#start-toolbar]
    'summary' => array(
       'type' => 'editor'
+      'language' => true,
       'toolbars' => ['fullscreen', 'source', 'undo', 'redo', 'bold']
     ),
    // 图片控件
@@ -157,6 +158,7 @@
 ```
 'edit_hidden' => array(
    array('name' => 'news_type', 'value' => 2),
+   array('name' => 'language_hidden', 'value' => 'name,title'),
 ),
 ```
 ### 详情页面
