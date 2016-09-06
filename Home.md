@@ -162,8 +162,9 @@
 ),
 ```
 ###### 页面跳转
+```
 'edit_redirect_location' => '/admin/store/edit',
-
+```
 ### 详情页面
 ###### 显示字段
 ```
