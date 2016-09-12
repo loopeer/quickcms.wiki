@@ -161,6 +161,12 @@
    array('name' => 'language_hidden', 'value' => 'name,title'),
 ),
 ```
+###### 业务账号隐藏值关联
+```
+'edit_hidden_business_id' => array(
+   'name' => 'store_id',
+),
+```
 ###### 页面跳转
 ```
 'edit_redirect_location' => '/admin/store/edit',
