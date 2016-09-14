@@ -167,6 +167,10 @@
    'name' => 'store_id',
 ),
 ```
+###### 编辑页面跳转地址
+```
+'edit_redirect_location' => '/admin/store/{id}/edit',
+```
 ###### 页面跳转
 ```
 'edit_redirect_location' => '/admin/store/edit',
