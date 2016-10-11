@@ -251,7 +251,7 @@
      'display_name' => '启用',
      'permission' => 'admin.test.changeStatus.enabled',
      'url' => '/admin/test/changeStatus',
-     'data' => array('status' => 1, 'publish_time' => 'now'),
+     'data' => array('status' => 1, 'publish_time' => 'now', 'admin_id' => 'admin_id'),
      'where' => array('status' => [0, 1]),
    ),
    // 操作自定义
