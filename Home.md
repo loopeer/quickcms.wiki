@@ -240,6 +240,8 @@
    'detail' => false,
    'delete' => false,
 ),
+// 禁用权限检查
+'disable_permission' => true,
 ```
 ###### 操作功能
 ```
