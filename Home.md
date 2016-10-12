@@ -262,6 +262,16 @@
         'method' => 'get',
         'url' => '/admin/account/addTopic'
    ),
+   // 带自定义参数的配置，外部需配置额外2个属性
+   'table_action' => array(
+        array(
+            'type' => 'redirect_with_id',
+            'name' => 'city_index',
+            'display_name' => '市区域管理',
+            'method' => 'get',
+            'url' => '/admin/area/{custom_id}/city'
+        ),
+    ),
    // 模态框
    array(
      'type' => 'dialog',
@@ -278,4 +288,9 @@
      ),
    ),
 ),
+```
+### 操作功能的自定义列表配置
+```
+'custom_id_relation_column' => 'parent_id',
+'custom_id_back_url' => '/admin/area',
 ```
