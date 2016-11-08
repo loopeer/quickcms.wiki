@@ -157,6 +157,11 @@
       'type' => 'tagsinput',
       'style' => 'tags'
    ),
+   // 多选控件
+   'name' => array(
+       'type' => 'checkbox',
+       'value' => ['1' => 'a', '2' => 'b', '3' => 'c'],
+   ),
 ),
 ```
 ###### 隐藏元素
