@@ -152,6 +152,11 @@
    'name' => array(
       'type' => 'language',
    ),
+   // 多标签控件(字段接受用逗号拼接的字符串)
+   'name' => array(
+      'type' => 'tagsinput',
+      'style' => 'tags'
+   ),
 ),
 ```
 ###### 隐藏元素
