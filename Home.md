@@ -73,8 +73,14 @@
 ###### 显示字段格式化
 ```
 'index_column_format' => array(
+    // 金额格式化，建议不使用，在Model中get时/100
     array('column' => 3, 'type' => 'amount'),
-    array('column' => 8, 'type' => 'date', 'format' => 'Y-m-d H:i')
+    // 日期格式化
+    array('column' => 8, 'type' => 'date', 'format' => 'Y-m-d H:i'),
+    // 自定义函数格式化字段值
+    array('column' => 5, 'type' => 'function', 'value' => function ($value) {
+            return strtotime($value) > time() ? $value : $value . '已结束';
+    }),
 ),
 ```
 ###### 列表排序
