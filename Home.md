@@ -59,7 +59,7 @@
     // html样式替换
     'avatar' => array(
        'type' => 'html',
-       // 图片样式
+       // 图片样式(如果图片需要自定义样式则使用该方法，否则请用图片类型实现)
        'param' => '<a href="%s" target="_blank"><img style="width:50px;height:50px" src="%s" alt=""></a>',
        // 链接样式
        //'param' => '<a href="%s" target="_blank" title="%s">点击查看</a>',
@@ -68,6 +68,10 @@
        'type' => 'limit',
        'param' => '50'
      ),
+    // 单张图片处理
+    'image' => array('type' => 'image'),
+    // 多张图片处理
+    'images' => array('type' => 'images'),
 ),
 ```
 ###### 显示字段格式化(索引从0开始)
