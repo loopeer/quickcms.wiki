@@ -91,6 +91,14 @@
 ```
 'sort' => array(['created_at', 'desc'], ['test_time', 'desc']),
 ```
+###### 表格列排序配置
+```
+// 需要显示排序的列就配置为true，不需要排序的列不用配置，默认没有排序列功能
+'table_sort' => array(
+        'id' => true,
+        'created_at' => true,
+    ),
+```
 ###### 列表条件
 ```
 'index_where' => array(
