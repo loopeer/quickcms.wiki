@@ -272,9 +272,11 @@
 'disable_permission' => true,
 ```
 ###### 操作功能
+```
 // 按钮排列布局，默认不填写的话是按钮下拉样式
 'table_action_line' => true,
-```
+
+// 按钮配置
 'table_action' => array(
    // 状态变更    
    array(
