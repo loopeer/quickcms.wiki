@@ -87,7 +87,7 @@
     }),
 ),
 ```
-###### 列表排序
+###### 列表排序（delete，请勿使用）
 ```
 'sort' => array(['created_at', 'desc'], ['test_time', 'desc']),
 ```
@@ -105,6 +105,13 @@
 'table_sort' => array(
         'id' => true,
         'created_at' => true,
+    ),
+```
+```
+// 默认排序配置
+'table_order' => array(
+        0 => 'desc',
+        5 => 'asc',
     ),
 ```
 ###### 列表条件
