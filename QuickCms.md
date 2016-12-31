@@ -53,6 +53,8 @@
           'dialog_title' => 'Modal',
           //模态框路由，结尾的'/'不能省略，url后会传递id值，路由需配置
           'url' => '/admin/test/detail/',
+          // id参数在列表中的索引位置，从0开始
+          'index' => 3,
           'width' => '80%'
         )
     ),
