@@ -1,5 +1,6 @@
 ## 用户模块
 ### 支持手机号和邮箱2种账号模式方式，参数分别为phone和email 
+### 发送验证码如果使用邮箱服务，需要在quickcms中配置account_send_email账户，在mail中配置具体参数
 #### 密码登陆API
 ```
 Route::get('login', '\Loopeer\QuickCms\Http\Controllers\Api\AccountController@loginByPassword');
