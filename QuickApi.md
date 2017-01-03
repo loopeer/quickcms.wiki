@@ -78,6 +78,10 @@ Route::post('feedback', '\Loopeer\QuickCms\Http\Controllers\Api\SystemController
 ```
 Route::post('registerPush', '\Loopeer\QuickCms\Http\Controllers\Api\SystemController@registerPush');
 ```
+#### 版本信息API
+```
+Route::get('version', '\Loopeer\QuickCms\Http\Controllers\Api\SystemController@version');
+```
 #### 文档视图API
 ```
 Route::get('document/about', '\Loopeer\QuickCms\Http\Controllers\Api\SystemController@document');
