@@ -9,7 +9,7 @@ Route::post('login', '\Loopeer\QuickCms\Http\Controllers\Api\AccountController@l
 ```
 Route::post('login', '\Loopeer\QuickCms\Http\Controllers\Api\AccountController@loginByCaptcha');
 ```
-#### 微信登录API
+#### 微信登录API(基于openid的scope)
 ```
 Route::post('loginByWeChat', '\Loopeer\QuickCms\Http\Controllers\Api\AccountController@loginByWeChat');
 ```
