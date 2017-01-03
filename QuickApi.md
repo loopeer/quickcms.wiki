@@ -3,11 +3,11 @@
 ### 发送验证码如果使用邮箱服务，需要在quickcms中配置account_send_email账户，在mail中配置具体参数
 #### 密码登陆API
 ```
-Route::get('login', '\Loopeer\QuickCms\Http\Controllers\Api\AccountController@loginByPassword');
+Route::post('login', '\Loopeer\QuickCms\Http\Controllers\Api\AccountController@loginByPassword');
 ```
 #### 验证码登陆API
 ```
-Route::get('login', '\Loopeer\QuickCms\Http\Controllers\Api\AccountController@loginByCaptcha');
+Route::post('login', '\Loopeer\QuickCms\Http\Controllers\Api\AccountController@loginByCaptcha');
 ```
 #### 注册API   
 // 如果业务中有使用到环信IM功能，可在quickcms中配置account_bind_im为true
