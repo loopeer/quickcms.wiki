@@ -27,6 +27,10 @@ Route::post('updatePassword', '\Loopeer\QuickCms\Http\Controllers\Api\AccountCon
 ```
 Route::get('captcha', '\Loopeer\QuickCms\Http\Controllers\Api\AccountController@captcha');
 ```
+#### 校验验证码API
+```
+Route::post('validatorCaptcha', '\Loopeer\QuickCms\Http\Controllers\Api\AccountController@validatorCaptcha');
+```
 #### 语音验证码API(手机号)
 ```
 Route::get('verify', '\Loopeer\QuickCms\Http\Controllers\Api\AccountController@verify');
