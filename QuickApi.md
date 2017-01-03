@@ -32,21 +32,26 @@ Route::get('verify', '\Loopeer\QuickCms\Http\Controllers\Api\AccountController@v
 ```
 #### 用户详情API
 ```
-Route::get('detail', '\Loopeer\QuickCms\Http\Controllers\Api\AccountController@detail')->middleware('auth');
+Route::get('detail', '\Loopeer\QuickCms\Http\Controllers\Api\AccountController@detail')
+->middleware('auth');
 ```
 #### 根据im_username获取用户详情API
 ```
-Route::get('easeMobDetail', '\Loopeer\QuickCms\Http\Controllers\Api\AccountController@easeMobDetail')->middleware('auth');
+Route::get('easeMobDetail', '\Loopeer\QuickCms\Http\Controllers\Api\AccountController@easeMobDetail')
+->middleware('auth');
 ```
 #### 用户更新API
 ```
-Route::post('update', '\Loopeer\QuickCms\Http\Controllers\Api\AccountController@update')->middleware('auth');
+Route::post('update', '\Loopeer\QuickCms\Http\Controllers\Api\AccountController@update')
+->middleware('auth');
 ```
 #### 用户业务xx记录
 ```
 // 不分页
-Route::get('{type}List', '\Loopeer\QuickCms\Http\Controllers\Api\AccountController@myList')->where(['type' => 'favorite|xxx']);
+Route::get('{type}List', '\Loopeer\QuickCms\Http\Controllers\Api\AccountController@myList')
+->where(['type' => 'favorite|xxx'])->middleware('auth');
 
 // 分页
-Route::get('{type}List', '\Loopeer\QuickCms\Http\Controllers\Api\AccountController@myListByPage')->where(['type' => 'favorite|xxx']);
+Route::get('{type}List', '\Loopeer\QuickCms\Http\Controllers\Api\AccountController@myListByPage')
+->where(['type' => 'favorite|xxx'])->middleware('auth');
 ```
