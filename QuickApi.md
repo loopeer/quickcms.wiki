@@ -20,7 +20,8 @@ Route::post('forgetPassword', '\Loopeer\QuickCms\Http\Controllers\Api\AccountCon
 ```
 #### 修改密码API
 ```
-Route::post('updatePassword', '\Loopeer\QuickCms\Http\Controllers\Api\AccountController@updatePassword')->middleware('auth');
+Route::post('updatePassword', '\Loopeer\QuickCms\Http\Controllers\Api\AccountController@updatePassword')
+->middleware('auth');
 ```
 #### 验证码API(手机号+邮箱)
 ```
