@@ -1,5 +1,11 @@
 ## 快速开发配置文件文档
 
+### 路由匹配规则支持2种方式；
+1、路由名称的规则：使用resource的情况下，laravel会默认为每个route都设置routeName，控制器会通过该routeName来查找对应generals下的配置文件；
+2、路由path的规则：在不使用resource的情况下，也没有设置route的name情况下，控制器会读取route的path值来查询对应generals下得配置文件；(以前一直都是使用的该方式)
+
+针对第一种配置方式，可以实现相同模块配置文件复用的问题，比如orderReview、orderPass、可以配置在一个文件中，只修改部分不同的配置定义；
+
 #### Model对象(必填)
 ```
 'model_class' => 'App\Models\Test',
