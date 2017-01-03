@@ -84,5 +84,5 @@ Route::get('version', '\Loopeer\QuickCms\Http\Controllers\Api\SystemController@v
 ```
 #### 文档视图API
 ```
-Route::get('document/about', '\Loopeer\QuickCms\Http\Controllers\Api\SystemController@document');
+Route::get('document/xxx', '\Loopeer\QuickCms\Http\Controllers\Api\SystemController@document');
 ```
