@@ -64,3 +64,21 @@ Route::get('{type}List', '\Loopeer\QuickCms\Http\Controllers\Api\AccountControll
 Route::get('{type}List', '\Loopeer\QuickCms\Http\Controllers\Api\AccountController@myListByPage')
 ->where(['type' => 'favorite|xxx'])->middleware('auth');
 ```
+
+## 系统模块
+#### 初始化配置参数API
+```
+Route::get('init', '\Loopeer\QuickCms\Http\Controllers\Api\SystemController@initialize');
+```
+#### 反馈API
+```
+Route::post('feedback', '\Loopeer\QuickCms\Http\Controllers\Api\SystemController@feedback');
+```
+#### 注册推送设备API
+```
+Route::post('registerPush', '\Loopeer\QuickCms\Http\Controllers\Api\SystemController@registerPush');
+```
+#### 文档视图API
+```
+Route::get('document/about', '\Loopeer\QuickCms\Http\Controllers\Api\SystemController@document');
+```
