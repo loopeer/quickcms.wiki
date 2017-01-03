@@ -9,6 +9,10 @@ Route::post('login', '\Loopeer\QuickCms\Http\Controllers\Api\AccountController@l
 ```
 Route::post('login', '\Loopeer\QuickCms\Http\Controllers\Api\AccountController@loginByCaptcha');
 ```
+#### 微信登录API
+```
+Route::post('loginByWeChat', '\Loopeer\QuickCms\Http\Controllers\Api\AccountController@loginByWeChat');
+```
 #### 注册API   
 // 如果业务中有使用到环信IM功能，可在quickcms中配置account_bind_im为true
 ```
