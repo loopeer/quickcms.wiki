@@ -46,7 +46,7 @@ Route::get('easeMobDetail', '\Loopeer\QuickCms\Http\Controllers\Api\AccountContr
 Route::post('update', '\Loopeer\QuickCms\Http\Controllers\Api\AccountController@update')
 ->middleware('auth');
 ```
-#### 用户业务xx记录
+#### 用户业务xx记录(排序规则：记录的创建时间降序)
 ```
 // 不分页
 Route::get('{type}List', '\Loopeer\QuickCms\Http\Controllers\Api\AccountController@myList')
