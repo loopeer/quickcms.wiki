@@ -42,3 +42,11 @@ Route::get('easeMobDetail', '\Loopeer\QuickCms\Http\Controllers\Api\AccountContr
 ```
 Route::post('update', '\Loopeer\QuickCms\Http\Controllers\Api\AccountController@update')->middleware('auth');
 ```
+#### 用户业务xx记录
+```
+// 不分页
+Route::get('{type}List', '\Loopeer\QuickCms\Http\Controllers\Api\AccountController@myList')->where(['type' => 'favorite|xxx']);
+
+// 分页
+Route::get('{type}List', '\Loopeer\QuickCms\Http\Controllers\Api\AccountController@myListByPage')->where(['type' => 'favorite|xxx']);
+```
