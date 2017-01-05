@@ -1,5 +1,8 @@
 ## 快速开发配置文件文档
 
+### 语言
+默认app.php配置文件中的locale=en，如果需要使用中文的提示，需要把locale改为zh
+
 ### 路由匹配规则支持2种方式；
 1、路由名称的规则：使用resource的情况下，laravel会默认为每个route都设置routeName，控制器会通过该routeName来查找对应generals下的配置文件；
 
