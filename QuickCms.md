@@ -159,6 +159,8 @@
    ),
    // 默认input输入框
    'title' => array('validator' => array('required' => true)),
+   // 密码控件
+   'title' => array('type' => 'password', 'validator' => array('required' => true)),
    // 日期控件
    'publish_time' => array(
       'type' => 'date',
