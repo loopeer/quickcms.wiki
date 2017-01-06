@@ -159,8 +159,8 @@
    ),
    // 默认input输入框
    'title' => array('validator' => array('required' => true)),
-   // 密码控件
-   'title' => array('type' => 'password', 'validator' => array('required' => true)),
+   // 密码控件,如果需要在编辑页面不设置该密码控件，可使用'disabled' => true来控制
+   'password' => array('type' => 'password', 'validator' => array('required' => true), 'disabled' => true),
    // 日期控件
    'publish_time' => array(
       'type' => 'date',
