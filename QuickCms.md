@@ -216,6 +216,10 @@
 'edit_hidden' => array(
    array('name' => 'news_type', 'value' => 2),
    array('name' => 'language_hidden', 'value' => 'name,title'),
+   // 当隐藏元素只需要在创建或者更新时才存在，可设置action=create|edit，默认不设置action
+   // 需要获取当前后台登陆管理员id，可以设置admin_id=true
+   array('name' => 'created_by', 'admin_id' => true, 'action' => 'create'),
+   array('name' => 'updated_by', 'admin_id' => true, 'action' => 'edit'),
 ),
 ```
 ###### 业务账号隐藏值关联
