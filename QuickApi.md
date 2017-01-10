@@ -93,3 +93,9 @@ Route::get('document/xxx', '\Loopeer\QuickCms\Http\Controllers\Api\SystemControl
 ```
 Route::get('advert/list', '\Loopeer\QuickCms\Http\Controllers\Api\AdvertController@index');
 ```
+
+## 分类模块
+#### 分类列表
+```
+Route::get('category/list', '\Loopeer\QuickCms\Http\Controllers\Api\CategoryController@index');
+```
