@@ -86,3 +86,10 @@ Route::get('version', '\Loopeer\QuickCms\Http\Controllers\Api\SystemController@v
 ```
 Route::get('document/xxx', '\Loopeer\QuickCms\Http\Controllers\Api\SystemController@document');
 ```
+
+
+### 广告模块
+#### 广告列表
+```
+Route::get('advert/list', '\Loopeer\QuickCms\Http\Controllers\Api\AdvertController@index');
+```
