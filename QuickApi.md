@@ -1,5 +1,6 @@
 ##### 框架封装了ApiBaseModel，实现了常用的方法，可直接继承使用
 ##### 支持手机号和邮箱2种账号方式，请求参数分别为phone和email
+##### ApiResponse返回的message支持国际化语言，语言切换配置为app.php的locale=en/zh
 ## 用户模块
 #### 密码登陆API
 ```
