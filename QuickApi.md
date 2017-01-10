@@ -1,7 +1,6 @@
 ##### 框架封装了ApiBaseModel，实现了常用的方法，可直接继承使用
+##### 支持手机号和邮箱2种账号方式，请求参数分别为phone和email
 ## 用户模块
- 
-### 发送验证码如果使用邮箱服务，需要在quickcms中配置account_send_email账户，在mail中配置具体参数
 #### 密码登陆API
 ```
 Route::post('login', '\Loopeer\QuickCms\Http\Controllers\Api\AccountController@loginByPassword');
