@@ -88,7 +88,7 @@ Route::get('document/xxx', '\Loopeer\QuickCms\Http\Controllers\Api\SystemControl
 ```
 
 
-### 广告模块
+## 广告模块
 #### 广告列表
 ```
 Route::get('advert/list', '\Loopeer\QuickCms\Http\Controllers\Api\AdvertController@index');
