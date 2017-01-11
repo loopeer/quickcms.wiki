@@ -22,7 +22,7 @@
 ```
 ###### 显示名称(默认读取表字段的comment)
 ```
-'index_column_name' => array('ID', '名称', '状态', '操作'),
+'index_column_name' => array('ID', '名称', '状态'),
 ```
 ###### 多表关联
 ```
