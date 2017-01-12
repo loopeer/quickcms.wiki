@@ -36,6 +36,8 @@
 'index_multi_column' => array('user_id', 'users.name as user_name', 'tests.name', 'roles.name as role_name'),
 ```
 ###### 显示字段自定义
+    // 可供使用的样式代码截图
+    ![](http://7xpf31.com1.z0.glb.clouddn.com/quickcms-style-label.png)
 ```
 'index_column_rename' => array(
    // 枚举映射
@@ -51,8 +53,6 @@
          1 => '<span class="label label-success">已启用</span>',
       )
     ),
-    // 可供使用的样式代码截图
-    ![](http://7xpf31.com1.z0.glb.clouddn.com/quickcms-style-label.png)
     // 模态框
     'id' => array(
        'type' => 'dialog',
