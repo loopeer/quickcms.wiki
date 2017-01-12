@@ -51,6 +51,7 @@
          1 => '<span class="label label-success">已启用</span>',
       )
     ),
+
     // 模态框
     'id' => array(
        'type' => 'dialog',
