@@ -51,7 +51,8 @@
          1 => '<span class="label label-success">已启用</span>',
       )
     ),
-
+    // 可供使用的样式代码截图
+    ![](http://7xpf31.com1.z0.glb.clouddn.com/quickcms-style-label.png)
     // 模态框
     'id' => array(
        'type' => 'dialog',
