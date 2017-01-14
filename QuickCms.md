@@ -37,7 +37,10 @@
 #### 列表页面
 ###### 显示字段(必填)
 ```
+// 单表查询
 'index_column' => array('id', 'name', 'status'),
+// 多表查询，user为模型中定义的方法，email为user对象的属性
+'index_column' => array('id', 'name', 'status', 'user.email'),
 ```
 ###### 显示名称(默认读取表字段的comment)
 ```
