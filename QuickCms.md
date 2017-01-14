@@ -14,6 +14,25 @@
 ```
 'model_class' => 'App\Models\Test',
 'model_name' => '测试',
+
+#### 查询页面
+```
+'query' => array(
+        // 默认type=input，默认operator为=
+        ['name' => 'ID', 'column' => 'id'],
+        // 当operator=like时模糊搜索，默认为精确搜索
+        ['name' => '名称', 'column' => 'name', 'operator' => 'like'],
+        // 下拉框控件，param接受枚举的key，并自动添加空value的全部选项
+        ['name' => '状态', 'column' => 'status', 'type' => 'selector', 'param' => 'online_offline_status'],
+        // 多选框控件，param接受枚举的key
+        ['name' => '标签类型', 'column' => 'type', 'type' => 'checkbox', 'param' => 'normal_disable_status'],
+        // 日期段控件
+        ['name' => '创建时间', 'column' => 'created_at', 'type' => 'date', 'operator' => 'between'],
+        // 日期控件
+        ['name' => '更新时间', 'column' => 'created_at', 'type' => 'date'],
+    ),
+```
+
 ```
 #### 列表页面
 ###### 显示字段(必填)
