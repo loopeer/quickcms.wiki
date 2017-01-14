@@ -324,6 +324,8 @@
    'edit' => false,
    'detail' => false,
    'delete' => false,
+   // 全表数据导出excel
+   'table_export_excel' => true,
 ),
 // 禁用权限检查
 'disable_permission' => true,
