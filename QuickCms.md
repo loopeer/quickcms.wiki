@@ -324,7 +324,7 @@
    'edit' => false,
    'detail' => false,
    'delete' => false,
-   // 全表数据导出excel
+   // 全表数据导出excel,定义指定route到GeneralController@tableExportExcel
    'table_export_excel' => true,
 ),
 // 禁用权限检查
