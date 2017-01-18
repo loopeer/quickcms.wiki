@@ -27,8 +27,8 @@
         ['name' => '状态', 'column' => 'status', 'type' => 'selector', 'param' => 'online_offline_status'],
         // 多选框控件，param接受枚举的key
         ['name' => '标签类型', 'column' => 'type', 'type' => 'checkbox', 'param' => 'normal_disable_status'],
-        // 日期段控件
-        ['name' => '创建时间', 'column' => 'created_at', 'type' => 'date', 'operator' => 'between'],
+        // 日期段控件，format格式化日期控件参数:c-20表示20年前,c+1表示1年后
+        ['name' => '创建时间', 'column' => 'created_at', 'type' => 'date', 'operator' => 'between', 'format' => ['yearRange' => 'c-20:c+1']],
         // 日期控件
         ['name' => '更新时间', 'column' => 'created_at', 'type' => 'date'],
     ),
