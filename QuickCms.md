@@ -263,13 +263,14 @@
 ### 详情页面
 ###### 显示字段
 ```
-'detail_column' => ['id', 'name', 'title',  'status', 'created_at'],
+// user.email 支持model中定义的关联对象
+'detail_column' => ['id', 'name', 'title',  'status', 'created_at', 'user.email'],
 ```
 ###### 显示名称(默认读取表字段的comment)
 ```
 'detail_column_name' => array('ID', '名称', '标题', '状态', '创建时间'),
 ```
-###### 多表关联
+###### 多表关联（废弃，请勿使用）
 ```
 'detail_multi_join' => array(
    ['users', 'users.id', '=', 'feedbacks.account_id'],
