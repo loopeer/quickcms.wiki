@@ -1,4 +1,4 @@
-`
+```
 protected $buttons = [
         'actions' => [
             [
@@ -59,4 +59,4 @@ protected $buttons = [
         ['column' => 'images', 'type' => 'image'],
         ['column' => 'user.name']
     ];
-`
+```
